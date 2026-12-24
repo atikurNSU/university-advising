@@ -1,0 +1,14 @@
+{
+  "name": "university-advising",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plan a semester with prerequisite, seat and clash checks.",
+  "author": "atikurNSU",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
