@@ -47,3 +47,7 @@ The page sends its data to `/api/state` after each change, and the server saves 
 Owner: [atikurNSU](https://github.com/atikurNSU)
 
 Courses, seats and times are samples kept in `advising.js`. Sending to the advisor only marks the plan as sent.
+
+## License
+
+[MIT](LICENSE)

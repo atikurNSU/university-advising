@@ -4,6 +4,7 @@
   "private": true,
   "description": "Plan a semester with prerequisite, seat and clash checks.",
   "author": "atikurNSU",
+  "license": "MIT",
   "scripts": {
     "start": "node --disable-warning=ExperimentalWarning server.js",
     "test": "node --disable-warning=ExperimentalWarning --test"
